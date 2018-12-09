@@ -6,6 +6,8 @@ A fully featured universal media player remote watch app for Pebble that allows 
 
 Skipstone is an open-source project by @petehare, @spangborn, and @iNeal.
 
+Available from https://apps.rebble.io/en_US/application/52f1095ba0cb6abe6d002f05?section=watchapps
+
 ## PebbleKit JS
 Skipstone uses PebbleKit JS, introduced with Pebble SDK 2.0, to make HTTP requests and thus, not require a companion app.
 
