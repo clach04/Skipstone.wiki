@@ -41,6 +41,13 @@ How to set up VLC?
   * Click Save.
   * Restart VLC.
 
+NOTE Under Windows with VLC 3.x I've not had much success with enabling (LUA) http remote support via the GUI. I have had success using the command line parameters specified at https://wiki.videolan.org/documentation:modules/http_intf/, i.e.:
+
+   vlc.exe  --http-host=0.0.0.0 --http-port=8080
+   vlc  --http-host 0.0.0.0 --http-port 8080  # Linux
+
+and using password specified in the GUI config.
+
 How to add a VLC player to Skipstone?
   * Open Skipstone settings.
   * Add a new VLC player.
