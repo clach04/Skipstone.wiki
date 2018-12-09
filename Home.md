@@ -83,15 +83,15 @@ Also see https://github.com/clach04/skipstone_server/ for controlling PC/desktop
 
 ## Changelog
 
-v1.1.2
+#### v1.1.2
 Make XBMC and VLC refresh status every 5 seconds.
-v1.1.1
+#### v1.1.1
 Add WDTV support.
-v1.1
+#### v1.1
 Add Plex support.
-v1.0.1
+#### v1.0.1
 Fix XBMC authentication issue.
-v1.0
+#### v1.0
 Initial public release.
 
 ## Open Source
