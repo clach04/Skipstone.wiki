@@ -46,7 +46,7 @@ NOTE Under Windows with VLC 3.x I've not had much success with enabling (LUA) ht
     vlc.exe  --http-host=0.0.0.0 --http-port=8080
     vlc  --http-host 0.0.0.0 --http-port 8080  # Linux
 
-and using password specified in the GUI config.
+and using password specified in the GUI config. Ensure this is working on vlc machine via; http://localhost:8080 and then specify password (leave username blank).
 
 How to add a VLC player to Skipstone?
   * Open Skipstone settings.
