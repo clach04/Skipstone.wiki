@@ -79,7 +79,13 @@ How to add a WDTV player to Skipstone?
   * Enter the IP address of your WDTV in the Server field. (eg. 192.168.1.11)
   * Tap the Save button when you're done.
 
-Also see https://github.com/clach04/skipstone_server/ for controlling PC/desktop.
+Also, see https://github.com/clach04/skipstone_server/ for controlling PC/desktop.
+
+---------------
+
+Apple TV (AirControl) support is in branch atv
+
+---------------
 
 ## Changelog
 
