@@ -57,9 +57,9 @@ How to add a VLC player to Skipstone?
   * Enter the Lua password we set earlier in the Password field.
   * Tap the Save button when you're done.
 
-## XBMC
+## XBMC / Kodi
 
-  * How to add a XBMC player to Skipstone?
+How to add a XBMC player to Skipstone?
   * Open Skipstone settings.
   * Add a new XBMC player.
   * Enter a friendly name in the Title field.
@@ -71,7 +71,7 @@ How to add a VLC player to Skipstone?
 
 ## WD TV
 
-  * How to add a WDTV player to Skipstone?
+How to add a WDTV player to Skipstone?
   * Open Skipstone settings.
   * Add a new WDTV player.
   * Enter a friendly name in the Title field.
